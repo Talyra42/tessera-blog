@@ -83,14 +83,14 @@ pjax:
   enable: true
   exclude:
 
-# 封面（新版主题新增项）
+# 封面
 # random_cover_dir：未设置 cover 的文章从该目录随机取封面，目录相对站点 source/
 cover:
   random_cover_dir: cover
 
-# 首页开屏模块 home_top（新版主题新增项）
+# 首页开屏模块 home_top
 # 标语卡 + 滚动图标墙 + 分类入口 + 推荐位，仅首页第一页显示。
-# icons / category 为数组，覆盖时整组替换（不会与主题默认合并），需写全。
+# icons / category 为数组，覆盖时整组替换，按需写自己的列表即可。
 home_top:
   enable: true
   title: 只要想念
@@ -130,20 +130,20 @@ home_top:
       color: "#00add8"
     - icon: fab fa-php
       color: "#777bb4"
-  # 分类入口：建议 2-3 个，color 支持渐变
+  # 分类入口：建议 2-3 个；color 用作图标描边与悬停强调色（渐变只取第一个颜色）
   category:
     - name: Linux
       path: /categories/linux/
       icon: fas fa-dove
-      color: "linear-gradient(120deg, #425AEF, #7a8eff)"
+      color: "#425AEF"
     - name: 前端
       path: /categories/frontend/
       icon: fas fa-fire
-      color: "linear-gradient(120deg, #f65c2c, #ff9a52)"
+      color: "#f65c2c"
     - name: 后端
       path: /categories/backend/
       icon: fas fa-book
-      color: "linear-gradient(120deg, #0fb6a5, #4cd9b0)"
+      color: "#0fb6a5"
   # 推荐位横幅：image 留空则用主题色渐变兜底
   banner:
     enable: true

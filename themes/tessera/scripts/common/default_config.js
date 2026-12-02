@@ -5,8 +5,7 @@ module.exports = {
   nav: {
     logo: '/img/tessera-logo.svg',
     display_title: true,
-    display_post_title: true,
-    fixed: false
+    display_post_title: true
   },
   menu: null,
   code_blocks: {
@@ -31,7 +30,8 @@ module.exports = {
     index_enable: true,
     aside_enable: true,
     archives_enable: true,
-    default_cover: null
+    default_cover: null,
+    random_cover_dir: 'img/cover'
   },
   error_img: {
     flink: '/img/friend_404.gif',
@@ -51,7 +51,6 @@ module.exports = {
       label: true
     },
     post: {
-      position: 'left',
       date_type: 'both',
       date_format: 'date',
       categories: true,
@@ -415,10 +414,6 @@ module.exports = {
   tag_ui: null,
   rounded_corners_ui: true,
   text_align_justify: false,
-  mask: {
-    header: true,
-    footer: true
-  },
   preloader: {
     enable: true,
     source: 1,
@@ -568,6 +563,7 @@ module.exports = {
   pwa: {
     enable: false,
     manifest: null,
+    theme_color: null,
     apple_touch_icon: null,
     favicon_32_32: null,
     favicon_16_16: null,
