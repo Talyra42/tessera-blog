@@ -21,7 +21,7 @@ menu:
 
 # 社交链接（图标: 链接 || 描述 || 颜色）
 social:
-  fab fa-github: https://github.com/Talyra42 || Github || '#24292e'
+  fab fa-github: https://github.com/Talyra42 || Github || '#24292e' || '#f0f6fc'
   fas fa-envelope: mailto:talyra42@foxmail.com || Email || '#4a7dbe'
 
 # 文章版权信息
@@ -44,12 +44,15 @@ footer:
 aside:
   card_author:
     enable: true
+    # 作者卡头像（与关于页一致）；留空则回退全局 avatar.img
+    avatar: /img/avatar.png
     description: 这里记录我的学习与思考，欢迎常来逛逛 ✨
     button:
       enable: true
-      icon: fab fa-github
-      text: Follow Me
-      link: https://github.com/Talyra42
+      icon: fab fa-bilibili
+      text: Bilibili
+      link: https://space.bilibili.com/670895955
+      color: '#00A1D6'
   card_announcement:
     enable: false
     content: 这里记录我的学习与思考，欢迎常来逛逛 ✨

@@ -147,6 +147,18 @@ if hexo-config('darkmode.enable') || hexo-config('display_mode') == 'dark'
     #aside-content .aside-list > .aside-list-item:not(:last-child)
       border-bottom: 1px dashed alpha(#FFFFFF, .1)
 
+    // 社交图标：深色由 social 配置的第 4 段注入，未配置时沿用浅色 / 文字色
+    #aside-content .card-info .card-info-social-icons i
+      color: var(--social-color-dark, var(--social-color-light, inherit))
+
+    // 作者卡关注按钮：深色沿用主题蓝（与浅色一致），避免 --btn-bg 的深灰底色与卡片糊在一起
+    #aside-content .card-info #card-info-btn
+      background-color: var(--card-info-btn-bg, $button-bg)
+      color: $button-color
+
+      &:hover
+        background-color: var(--card-info-btn-hover, $button-hover-color)
+
     // Gitalk
     #gitalk-container
       filter: brightness(.8)

@@ -40,9 +40,10 @@ code_blocks:
 
 # 社交媒体链接
 # 格式:
-#   图标: 链接 || 描述 || 颜色
+#   图标: 链接 || 描述 || 浅色 || 深色
+#   颜色只写一个时深浅色共用；深色省略时沿用浅色；都不写则跟随主题文字色
 social:
-  # fab fa-github: https://github.com/xxxxx || Github || '#24292e'
+  # fab fa-github: https://github.com/xxxxx || Github || '#24292e' || '#f0f6fc'
   # fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
@@ -228,12 +229,17 @@ aside:
     category: true
   card_author:
     enable: true
+    # 作者卡头像（留空则使用全局 avatar.img）
+    avatar:
     description:
+    # 关注按钮：文案 / 图标 / 链接均可自定义，icon 填 Font Awesome 类名
     button:
       enable: true
       icon: fab fa-github
       text: Follow Me
       link: https://github.com/xxxxxx
+      # 按钮背景色（留空用主题蓝）；悬停自动加深
+      color:
   card_announcement:
     enable: true
     content: This is my Blog
